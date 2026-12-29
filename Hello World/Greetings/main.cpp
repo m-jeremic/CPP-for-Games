@@ -1,6 +1,5 @@
 #include <iostream>
 #include <string>
-#include <limits>
 
 int main() {
 	std::string name;
@@ -20,7 +19,15 @@ int main() {
 	}
 
 	std::cout << "Hello, " << name;
-	std::cout << ". You are " << age << " years old." << std::endl;
+	if (age < 25) {
+		std::cout << ". You are only " << age << " years old." << std::endl;
+	}
+	else if (age < 50) {
+		std::cout << ". You are already " << age << " years old." << std::endl;
+	}
+	else {
+		std::cout << ". You are very wise for your age." << std::endl;
+	}
 
 	return 0;
 }
