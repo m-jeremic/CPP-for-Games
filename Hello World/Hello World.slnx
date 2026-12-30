@@ -3,6 +3,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="Enums/Enums.vcxproj" Id="f384c9e6-c015-4528-b26e-4b9f85d6a980" />
   <Project Path="FileIO/FileIO.vcxproj" Id="e6516a05-04bc-4efe-9f29-2cf7a6f49e14" />
   <Project Path="Greetings/Greetings.vcxproj" Id="d3fc9eb1-4753-46f4-82ed-ee3eaf2334f3" />
   <Project Path="Hello World/Hello World.vcxproj" Id="78acbbc9-714c-459b-b4b2-c2c5998c6f82" />
