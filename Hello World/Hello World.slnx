@@ -3,6 +3,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="Auto/Auto.vcxproj" Id="61b8b60b-3fdb-4a7f-a44c-0a623fdb2d7c" />
   <Project Path="Booleans/Booleans.vcxproj" Id="13cda853-23ce-4165-9cb4-07294dcd372c" />
   <Project Path="Characters/Characters.vcxproj" Id="01251f48-cc9d-430d-9f2e-4aca4e1df49c" />
   <Project Path="Enums/Enums.vcxproj" Id="f384c9e6-c015-4528-b26e-4b9f85d6a980" />
