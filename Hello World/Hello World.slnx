@@ -3,6 +3,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="Booleans/Booleans.vcxproj" Id="13cda853-23ce-4165-9cb4-07294dcd372c" />
   <Project Path="Enums/Enums.vcxproj" Id="f384c9e6-c015-4528-b26e-4b9f85d6a980" />
   <Project Path="FileIO/FileIO.vcxproj" Id="e6516a05-04bc-4efe-9f29-2cf7a6f49e14" />
   <Project Path="Floats/Floats.vcxproj" Id="613445db-7608-4ab4-9bc4-2f2099ed8947" />
