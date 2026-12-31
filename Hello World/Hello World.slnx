@@ -16,6 +16,7 @@
   <Project Path="IO/IO.vcxproj" Id="4b67a28c-4400-41ba-b6cf-f3f7976377ad" />
   <Project Path="Pointers/Pointers.vcxproj" Id="c8606d84-51d9-4c46-91dd-2129a036f1b9" />
   <Project Path="Simple Calculator/Simple Calculator.vcxproj" Id="f1c10c9a-aa7f-4f52-9ad1-76c8f52b590c" />
+  <Project Path="Swap/Swap.vcxproj" Id="7677284e-a257-455e-8fab-264a99f246d7" />
   <Project Path="Type Conversion/Type Conversion.vcxproj" Id="332158e1-6fcd-4079-a0aa-08538afc1b16" />
   <Project Path="TypeConversion/TypeConversion.vcxproj" Id="028a125b-7fcb-45a7-96f7-e838c705fa1a" />
 </Solution>
