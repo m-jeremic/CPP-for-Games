@@ -3,6 +3,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="Area Calculator/Area Calculator.vcxproj" Id="e4275f7b-d783-4673-9689-758f53bebb63" />
   <Project Path="Arrays/Arrays.vcxproj" Id="09aa9030-956f-47bf-9c53-a2b1381cecd7" />
   <Project Path="Auto/Auto.vcxproj" Id="61b8b60b-3fdb-4a7f-a44c-0a623fdb2d7c" />
   <Project Path="Bitwise Manipulation/Bitwise Manipulation.vcxproj" Id="b0749d9b-9874-4f0b-9494-bfa51cb1d647" />
