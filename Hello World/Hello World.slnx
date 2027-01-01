@@ -5,6 +5,7 @@
   </Configurations>
   <Project Path="Arrays/Arrays.vcxproj" Id="09aa9030-956f-47bf-9c53-a2b1381cecd7" />
   <Project Path="Auto/Auto.vcxproj" Id="61b8b60b-3fdb-4a7f-a44c-0a623fdb2d7c" />
+  <Project Path="Bitwise Operators/Bitwise Operators.vcxproj" Id="0aeb2220-e489-46c8-be67-c24749d8e76a" />
   <Project Path="Booleans/Booleans.vcxproj" Id="13cda853-23ce-4165-9cb4-07294dcd372c" />
   <Project Path="Characters/Characters.vcxproj" Id="01251f48-cc9d-430d-9f2e-4aca4e1df49c" />
   <Project Path="Dynamic Array/Dynamic Array.vcxproj" Id="6bc94cd8-7c96-410a-8a48-4c834a80dab3" />
