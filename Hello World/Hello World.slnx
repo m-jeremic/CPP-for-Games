@@ -22,6 +22,7 @@
   <Project Path="IO/IO.vcxproj" Id="4b67a28c-4400-41ba-b6cf-f3f7976377ad" />
   <Project Path="Operators/Operators.vcxproj" Id="eec10caa-2081-42b6-b072-549ee7cb92d7" />
   <Project Path="Pointers/Pointers.vcxproj" Id="c8606d84-51d9-4c46-91dd-2129a036f1b9" />
+  <Project Path="Prime Number/Prime Number.vcxproj" Id="dce12f02-ff3f-4d0e-8273-463c7a3af7fc" />
   <Project Path="SharedPointers/SharedPointers.vcxproj" Id="c0200cf5-8d44-45bf-b750-8b88e8642b94" />
   <Project Path="Simple Calculator/Simple Calculator.vcxproj" Id="f1c10c9a-aa7f-4f52-9ad1-76c8f52b590c" />
   <Project Path="Swap/Swap.vcxproj" Id="7677284e-a257-455e-8fab-264a99f246d7" />
