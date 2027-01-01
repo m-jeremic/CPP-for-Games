@@ -15,6 +15,7 @@
   <Project Path="Hello World/Hello World.vcxproj" Id="78acbbc9-714c-459b-b4b2-c2c5998c6f82" />
   <Project Path="Integrals/Integrals.vcxproj" Id="d7e5b81c-e72c-4749-aba1-b2e469b6f8f9" />
   <Project Path="IO/IO.vcxproj" Id="4b67a28c-4400-41ba-b6cf-f3f7976377ad" />
+  <Project Path="Operators/Operators.vcxproj" Id="eec10caa-2081-42b6-b072-549ee7cb92d7" />
   <Project Path="Pointers/Pointers.vcxproj" Id="c8606d84-51d9-4c46-91dd-2129a036f1b9" />
   <Project Path="SharedPointers/SharedPointers.vcxproj" Id="c0200cf5-8d44-45bf-b750-8b88e8642b94" />
   <Project Path="Simple Calculator/Simple Calculator.vcxproj" Id="f1c10c9a-aa7f-4f52-9ad1-76c8f52b590c" />
