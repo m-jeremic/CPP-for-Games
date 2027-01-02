@@ -23,6 +23,7 @@
   <Project Path="Hello World/Hello World.vcxproj" Id="78acbbc9-714c-459b-b4b2-c2c5998c6f82" />
   <Project Path="Integrals/Integrals.vcxproj" Id="d7e5b81c-e72c-4749-aba1-b2e469b6f8f9" />
   <Project Path="IO/IO.vcxproj" Id="4b67a28c-4400-41ba-b6cf-f3f7976377ad" />
+  <Project Path="Lambda Functions/Lambda Functions.vcxproj" Id="b66ecc08-02bc-4a89-97a3-f4867cb80272" />
   <Project Path="Lambdas/Lambdas.vcxproj" Id="6ce7dc11-8c21-4d4e-b5c3-b39217a15688" />
   <Project Path="Operators/Operators.vcxproj" Id="eec10caa-2081-42b6-b072-549ee7cb92d7" />
   <Project Path="Pointers/Pointers.vcxproj" Id="c8606d84-51d9-4c46-91dd-2129a036f1b9" />
