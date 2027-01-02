@@ -13,6 +13,7 @@
   <Project Path="Dynamic Array/Dynamic Array.vcxproj" Id="6bc94cd8-7c96-410a-8a48-4c834a80dab3" />
   <Project Path="Enhanced Calculator/Enhanced Calculator.vcxproj" Id="beb59ca0-148c-4cae-b767-d50f62e9fc77" />
   <Project Path="Enums/Enums.vcxproj" Id="f384c9e6-c015-4528-b26e-4b9f85d6a980" />
+  <Project Path="Factorial/Factorial.vcxproj" Id="450f3dbd-dca5-4001-b42b-790e7f327630" />
   <Project Path="FileIO/FileIO.vcxproj" Id="e6516a05-04bc-4efe-9f29-2cf7a6f49e14" />
   <Project Path="Floats/Floats.vcxproj" Id="613445db-7608-4ab4-9bc4-2f2099ed8947" />
   <Project Path="FlowControl/FlowControl.vcxproj" Id="b634b44e-7b88-4ce6-b5f6-48c8df731c60" />
